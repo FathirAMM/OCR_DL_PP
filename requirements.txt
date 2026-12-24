@@ -1,7 +1,7 @@
-paddleocr
+streamlit>=1.41
+paddleocr>=2.7,<3
+paddlepaddle
 fuzzywuzzy
 numpy
 pillow
-streamlit
-paddlepaddle
-opencv-python
+opencv-python-headless
